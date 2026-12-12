@@ -509,14 +509,14 @@
             </div>
             <p>The <code>POST /pacs/studies/search</code> endpoint concatenated raw user input directly into SQL queries, allowing payloads like <code>' OR '1'='1</code> to bypass patient segregation and dump medical records.</p>
             <div class="video-wrapper">
-              <iframe src="https://www.youtube.com/embed/REPLACE_WITH_FLAW3_VIDEO_ID" title="Flaw 3 SQL Injection in DICOM Study Search Demo" allowfullscreen></iframe>
+              <iframe src="https://youtu.be/rwEqG6txTAU" title="Flaw 3 SQL Injection in DICOM Study Search Demo" allowfullscreen></iframe>
             </div>
             <div class="reflection-box">
               <strong>Reflection:</strong> Refactoring dynamic string concatenation into parameterized Prepared Statements strictly separated SQL query structure from user data, neutralizing tautology and UNION-based injection attacks.
             </div>
           </div>
           <div class="card-footer">
-            <a href="https://github.com/YOUR-USERNAME/TTTN3133-CaseStudy7-MediVault" target="_blank" rel="noopener" class="btn-github">View on GitHub</a>
+            <a href="https://github.com/FadShahhh8/medivault-FadliShah-flaw3-flaw6" target="_blank" rel="noopener" class="btn-github">View on GitHub</a>
           </div>
         </article>
 
@@ -578,14 +578,14 @@
             </div>
             <p>Unhandled database exceptions in <code>/pacs/error/handler</code> leaked raw SQL stack traces, table names, and server directory paths directly to client HTTP responses.</p>
             <div class="video-wrapper">
-              <iframe src="https://www.youtube.com/embed/REPLACE_WITH_FLAW6_VIDEO_ID" title="Flaw 6 Verbose Database Stack Traces Demo" allowfullscreen></iframe>
+              <iframe src="https://youtu.be/shch8xrgydE" title="Flaw 6 Verbose Database Stack Traces Demo" allowfullscreen></iframe>
             </div>
             <div class="reflection-box">
               <strong>Reflection:</strong> Implementing centralized exception handling that returns generic user-friendly error messages while logging detailed diagnostics securely on the server eliminated internal schema reconnaissance.
             </div>
           </div>
           <div class="card-footer">
-            <a href="https://github.com/YOUR-USERNAME/TTTN3133-CaseStudy7-MediVault" target="_blank" rel="noopener" class="btn-github">View on GitHub</a>
+            <a href="https://github.com/FadShahhh8/medivault-FadliShah-flaw3-flaw6" target="_blank" rel="noopener" class="btn-github">View on GitHub</a>
           </div>
         </article>
       </div>
