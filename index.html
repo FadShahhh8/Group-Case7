@@ -463,14 +463,14 @@
             </div>
             <p>Unbounded string copy functions (<code>strcpy</code>/<code>sprintf</code>) in <code>dicom_parse_header()</code> allow oversized DICOM patient headers to overwrite stack return addresses and trigger Remote Code Execution.</p>
             <div class="video-wrapper">
-              <iframe src="https://www.youtube.com/embed/REPLACE_WITH_FLAW1_VIDEO_ID" title="Flaw 1 Stack Buffer Overflow Exploit and Fix Demo" allowfullscreen></iframe>
+              <iframe src="https://www.youtube.com/embed/PiV2ol5oV4w?si=R5J4mMcF81QWuqVd" title="Flaw 1 Stack Buffer Overflow Exploit and Fix Demo" allowfullscreen></iframe>
             </div>
             <div class="reflection-box">
               <strong>Reflection:</strong> Replacing unsafe unbounded C string operations with bounds-checked alternatives (<code>strncpy</code>/<code>snprintf</code>) and strict length validation completely eliminated stack corruption while preserving DICOM header parsing reliability.
             </div>
           </div>
           <div class="card-footer">
-            <a href="https://github.com/YOUR-USERNAME/TTTN3133-CaseStudy7-MediVault" target="_blank" rel="noopener" class="btn-github">View on GitHub</a>
+            <a href="https://github.com/a211089-ukm/medivault-flaw1-buffer-overflow" target="_blank" rel="noopener" class="btn-github">View on GitHub</a>
           </div>
         </article>
 
@@ -486,14 +486,14 @@
             </div>
             <p>Administrative database credentials were stored in plaintext inside <code>app.config</code> and compiled directly into <code>DBConnector.cpp</code>, exposing credentials via <code>strings</code> binary inspection.</p>
             <div class="video-wrapper">
-              <iframe src="https://www.youtube.com/embed/REPLACE_WITH_FLAW2_VIDEO_ID" title="Flaw 2 Hardcoded Plaintext Secrets Exploit and Fix Demo" allowfullscreen></iframe>
+              <iframe src="https://www.youtube.com/embed/y6DmkGNWWaw" title="Flaw 2 Hardcoded Plaintext Secrets Exploit and Fix Demo" allowfullscreen></iframe>
             </div>
             <div class="reflection-box">
               <strong>Reflection:</strong> Externalizing database credentials to runtime environment variables via <code>std::getenv()</code> with fail-closed validation ensured zero secrets remain embedded in source control or compiled Linux binaries.
             </div>
           </div>
           <div class="card-footer">
-            <a href="https://github.com/YOUR-USERNAME/TTTN3133-CaseStudy7-MediVault" target="_blank" rel="noopener" class="btn-github">View on GitHub</a>
+            <a href="https://github.com/a211432-naufal/CaseStudy7-MediVault-Flaw2-4/tree/main/flaw2" target="_blank" rel="noopener" class="btn-github">View on GitHub</a>
           </div>
         </article>
 
@@ -532,14 +532,14 @@
             </div>
             <p>Writing temporary DICOM exports to a static, predictable filename in shared <code>/tmp</code> allowed local attackers to plant symbolic links and overwrite protected system configuration files.</p>
             <div class="video-wrapper">
-              <iframe src="https://www.youtube.com/embed/REPLACE_WITH_FLAW4_VIDEO_ID" title="Flaw 4 Temporary File Symlink Race Condition Demo" allowfullscreen></iframe>
+              <iframe src="https://www.youtube.com/embed/VU-0vPDvbjA" title="Flaw 4 Temporary File Symlink Race Condition Demo" allowfullscreen></iframe>
             </div>
             <div class="reflection-box">
               <strong>Reflection:</strong> Switching to POSIX <code>mkstemp()</code> generated unpredictable filenames atomically with <code>O_CREAT | O_EXCL</code> flags and <code>0600</code> permissions, preventing symlink redirection and unauthorized file reads.
             </div>
           </div>
           <div class="card-footer">
-            <a href="https://github.com/YOUR-USERNAME/TTTN3133-CaseStudy7-MediVault" target="_blank" rel="noopener" class="btn-github">View on GitHub</a>
+            <a href="https://github.com/a211432-naufal/CaseStudy7-MediVault-Flaw2-4/tree/main/flaw4" target="_blank" rel="noopener" class="btn-github">View on GitHub</a>
           </div>
         </article>
 
